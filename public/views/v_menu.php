@@ -1,8 +1,5 @@
 <?php
 /*
- * TP PHP
- * Vue menu
- *
  * Copyright 2016, Eric Dufour
  * http://techfacile.fr
  *
@@ -20,11 +17,6 @@
 				<li <?php echo ($page=='accueil' ? 'class="active"':'')?>>
 					<a href="index.php">
 						<?= MENU_ACCUEIL ?>
-					</a>
-				</li>
-				<li <?php echo ($page=='hello' ? 'class="active"':'')?>>
-					<a href="index.php?page=hello">
-						<?= MENU_HELLO ?>
 					</a>
 				</li>
     </ul>

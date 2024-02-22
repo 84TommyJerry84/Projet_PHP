@@ -1,16 +1,3 @@
-<?php
-/*
- * DS PHP
- * Vue Entete HTML du site
- *
- * Copyright 2017, Eric Dufour
- * http://techfacile.fr
- *
- * Licensed under the MIT license:
- * http://www.opensource.org/licenses/MIT
- *
- */
-?>
 <!DOCTYPE html>
 <html>
 	<head>

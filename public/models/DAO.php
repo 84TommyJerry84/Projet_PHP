@@ -3,8 +3,14 @@ require_once(PATH_MODELS.'Connexion.php');
 abstract class DAO 
 {
 
-  private $_erreur = null; //stocke les messages d'erreurs associées au PDOException
+  private $_erreur; //stocke les messages d'erreurs associées au PDOException
+  private $_debug;
   
+  public function __construct($debug)
+  {
+    $this->_debug = $debug;
+  }
+
   public function getErreur()
   {
    return $this->_erreur;
@@ -24,7 +30,8 @@ abstract class DAO
     return $pdos;
   }
  
-  // retourne un tableau 1D avec les données d'un seul enregistrement 
+  // retourne un tableau 1D avec les données d'un seul enregistrement
+  // ou false 
   public function queryRow($sql, $args = null)
   {
 	try
@@ -35,7 +42,9 @@ abstract class DAO
 	}
 	catch(PDOException $e)
 	{ 
-	  $this->_erreur = $e->getMessage();
+	  if($this->_debug)
+            die($e->getMessage());
+          $this->_erreur = 'query';
 	  $res = false;
 	} 
     return $res;
@@ -52,7 +61,9 @@ abstract class DAO
 	}
 	catch(PDOException $e)
 	{ 
-	  $this->_erreur = $e->getMessage();
+	  if($this->_debug)
+            die($e->getMessage());
+          $this->_erreur = 'query';
 	  $res = false;
 	} 
     return $res;

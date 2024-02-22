@@ -1,18 +1,9 @@
 <?php
-/* Module de PHP
- * Paramètres de configuration du site
- *
- * Copyright 2017, Eric Dufour
- * http://techfacile.fr
- *
- * Licensed under the MIT license:
- * http://www.opensource.org/licenses/MIT
- */
  
 const DEBUG = true; // production : false; dev : true
 
 // Accès base de données
-const BD_HOST = 'localhost';
+const BD_HOST = '';
 const BD_DBNAME = '';
 const BD_USER = '';
 const BD_PWD = '';
@@ -25,7 +16,7 @@ const AUTEUR = '';
 
 //dossiers racines du site
 define('PATH_CONTROLLERS','./controllers/c_');
-define('PATH_ENTITY','./entity/');
+define('PATH_ENTITY','./entities/');
 define('PATH_ASSETS','./assets/');
 define('PATH_LIB','./lib/');
 define('PATH_MODELS','./models/');
